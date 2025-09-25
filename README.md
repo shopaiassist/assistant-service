@@ -77,8 +77,7 @@ poetry run poe host-local-package-docs
 
 * [LICENSE](LICENSE.md)
 * [CHANGELOG](CHANGELOG.md)
-* [CONTRIBUTING](CONTRIBUTING.md)
-* [DEVELOPERS](DEVELOPERS.md)
+
 
 ---
 
